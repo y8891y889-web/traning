@@ -1,46 +1,41 @@
 {
-  "fetched_at": "2026-11-30T12:15:51.510202+09:00",
+  "fetched_at": "2026-12-01T19:33:10.043291+09:00",
   "source_url": "https://www.enecho.meti.go.jp/notice/whatsnew/2026/",
   "entries": [
     {
+      "title": "公募結果を更新しました",
+      "url": "https://www.enecho.meti.go.jp/appli/public_offer_result/",
+      "date": "2026-11-30"
+    },
+    {
       "title": "ガス事業生産動態統計調査を更新しました",
       "url": "https://www.enecho.meti.go.jp/statistics/gas/ga001/",
-      "date": "2026-11-30"
+      "date": "2026-11-27"
     },
     {
       "title": "ガス事業生産動態統計調査（ガス小売事業（特定ガス発生設備においてガスを発生させ、導管によりこれを供給するものに限る））を更新しました",
       "url": "https://www.enecho.meti.go.jp/statistics/gas/ga002/",
-      "date": "2026-11-27"
+      "date": "2026-11-25"
     },
     {
       "title": "「ICEF 2026」開催！GXから宇宙データセンターまで、最新テーマを世界の有識者が議論",
       "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/ICEF_2026.html",
-      "date": "2026-11-25"
+      "date": "2026-11-20"
     },
     {
       "title": "2027年1月から3月にかけて、岡崎市、横浜市、奈良市、長崎市にて「高レベル放射性廃棄物の最終処分に関する対話型全国説明会」を開催します",
       "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/nuclear/rw/jichitai-setsumei201709r.html",
-      "date": "2026-11-20"
+      "date": "2026-11-19"
     },
     {
       "title": "2040年の「送配電の現場」を守るために——官民で人手不足に挑む「現場ファースト運動」",
       "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/frontline_first_initiative_2026.html",
-      "date": "2026-11-19"
+      "date": "2026-11-10"
     },
     {
       "title": "いま「LNG」に何が起きている？——中東情勢に揺れる世界で、安定供給に向けた取り組みを日本が牽引",
       "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/lng_conference2026.html",
-      "date": "2026-11-10"
-    },
-    {
-      "title": "公募結果を更新しました",
-      "url": "https://www.enecho.meti.go.jp/appli/public_offer_result/",
       "date": "2026-11-06"
-    },
-    {
-      "title": "冬の暖房に欠かせない灯油の流通を守る！新たな施策がスタート",
-      "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/touyu_2026.html",
-      "date": "2026-11-05"
     },
     {
       "title": "公募を更新しました",

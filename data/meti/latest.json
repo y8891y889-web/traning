@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-11-30T12:15:43.568501+09:00",
+  "fetched_at": "2026-12-01T19:33:03.055380+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "JSTと近畿経産局の連携企画でバイオものづくりの最先端を共有！「Gtex・関西バイオものづくりオンライン月例発表会特別回」を開催＆登壇情報を公開！",
+      "url": "https://www.kansai.meti.go.jp/2-4bio/biomonodukuri/biomonodukuri_monthly_session_R8fy_eventinfomation.html",
+      "date": "2026-12-01"
+    },
     {
       "title": "2026年度冬季の電力需給の見通し（11月27日公表）",
       "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/261127_jyukyu.pdf",
@@ -26,11 +31,6 @@
       "title": "2026年度中の再エネ特措法に基づく認定の申請にかかる期限日について",
       "url": "https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/dl/announce/20261106_nendokigen.pdf",
       "date": "2026-11-06"
-    },
-    {
-      "title": "バイオものづくりの最先端を共有！「関西バイオものづくりオンライン月例発表会」第7回（11月回）は11月19日（木曜日）開催です！（株）ミーバイオ早水代表取締役、Green Earth Institute（株）古城執行役員CTOが御登壇。",
-      "url": "https://www.kansai.meti.go.jp/2-4bio/biomonodukuri/biomonodukuri_monthly_session_R8fy_eventinfomation.html",
-      "date": "2026-11-02"
     },
     {
       "title": "2026年製品安全総点検月間（11月1日から）",
@@ -280,11 +280,6 @@
     {
       "title": "中部経済産業局は名古屋第4地方合同庁舎へ移転しました",
       "url": "https://www.chubu.meti.go.jp/koho/info_2026/20260721/index.html",
-      "date": "2026-07-21"
-    },
-    {
-      "title": "日本産業規格（JIS）を制定・改正しました（2026年7月分）",
-      "url": "https://www.meti.go.jp/policy/economy/hyojun-kijun/jiskouji/20260721001.html",
       "date": "2026-07-21"
     }
   ]

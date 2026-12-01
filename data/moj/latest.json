@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-11-30T12:15:46.686325+09:00",
+  "fetched_at": "2026-12-01T19:33:05.543451+09:00",
   "source_url": "https://www.moj.go.jp/list_info.html",
   "entries": [
+    {
+      "title": "第78回人権週間　令和8年12月4日（金）～12月10日（木）",
+      "url": "https://www.moj.go.jp/JINKEN/jinken04_00377.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "法務大臣閣議後記者会見の概要－令和８年１１月２７日（金）",
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01196.html",
+      "date": "2026-11-27"
+    },
     {
       "title": "法務大臣閣議後記者会見の概要－令和８年１１月２４日（火）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01195.html",
@@ -51,6 +61,11 @@
       "title": "法務大臣閣議後記者会見の概要－令和８年１０月３０日（金）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01188.html",
       "date": "2026-10-30"
+    },
+    {
+      "title": "全ての会社・法人等において代表者等の住所を非表示とする旨の申出が可能となります（令和８年１２月１日から）",
+      "url": "https://www.moj.go.jp/MINJI/minji06_00257.html",
+      "date": "2026-12-01"
     },
     {
       "title": "法務大臣閣議後記者会見の概要－令和８年１０月２７日（火）",
@@ -986,21 +1001,6 @@
       "title": "法務大臣閣議後記者会見の概要－令和６年１２月１３日（金）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00568.html",
       "date": "2024-12-13"
-    },
-    {
-      "title": "事務補佐員の募集（国際課・令和７年４月１日採用）",
-      "url": "https://www.moj.go.jp/kokusai/kokusai01_00012.html",
-      "date": "2025-04-01"
-    },
-    {
-      "title": "法務大臣閣議後記者会見の概要－令和６年１２月１０日（火）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00567.html",
-      "date": "2024-12-10"
-    },
-    {
-      "title": "法務大臣閣議後記者会見の概要－令和６年１２月６日（金）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00566.html",
-      "date": "2024-12-06"
     }
   ]
 }
