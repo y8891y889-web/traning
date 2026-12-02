@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-01T19:34:13.482164+09:00",
+  "fetched_at": "2026-12-03T02:21:18.502514+09:00",
   "source_url": "https://blog.talosintelligence.com/rss/",
   "entries": [
+    {
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "date": "2026-12-01"
+    },
     {
       "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
       "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
@@ -70,11 +75,6 @@
     {
       "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases",
       "url": "https://blog.talosintelligence.com/ir-trends-q3-2026/",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "NIK C2: The new AI-enabled command-and-control framework",
-      "url": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/",
       "date": "2026-10-29"
     }
   ]

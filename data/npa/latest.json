@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-01T19:33:12.412687+09:00",
+  "fetched_at": "2026-12-03T02:20:18.962769+09:00",
   "source_url": "https://www.npa.go.jp/newlyarrived/index.html",
   "entries": [
+    {
+      "title": "サイバー事案の被害を対象とした事業者等向け通報・相談窓口の開設について",
+      "url": "https://www.npa.go.jp/news/release/2026/20261201320.html",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "令和８年10月末の特殊詐欺の認知・検挙状況等について",
+      "url": "https://www.npa.go.jp/publications/statistics/sousa/sagi.html",
+      "date": "2026-12-02"
+    },
     {
       "title": "アクセス制御機能に関する技術の研究開発情報の募集について",
       "url": "https://www.npa.go.jp/news/release/2026/20261201318.html",
@@ -51,11 +61,6 @@
       "title": "警察と金融機関との間における「情報共有型連携」の全国一元運用の開始について",
       "url": "https://www.npa.go.jp/bureau/criminal/souni/tokusyusagi/20261105.pdf",
       "date": "2026-11-05"
-    },
-    {
-      "title": "令和８年９月末の特殊詐欺の認知・検挙状況等について",
-      "url": "https://www.npa.go.jp/publications/statistics/sousa/sagi.html",
-      "date": "2026-11-04"
     },
     {
       "title": "重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律に基づく対象特別要人所在施設等の指定について（第45回全国豊かな海づくり大会関係）",

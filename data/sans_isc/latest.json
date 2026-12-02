@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-01T19:33:50.382280+09:00",
+  "fetched_at": "2026-12-03T02:20:55.650324+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+      "url": "https://isc.sans.edu/diary/rss/33566",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33564",
+      "date": "2026-12-01"
+    },
     {
       "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
       "url": "https://isc.sans.edu/diary/rss/33562",
@@ -41,16 +51,6 @@
       "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
       "url": "https://isc.sans.edu/diary/rss/33554",
       "date": "2026-11-25"
-    },
-    {
-      "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33550",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-      "url": "https://isc.sans.edu/diary/rss/33552",
-      "date": "2026-11-24"
     }
   ]
 }
