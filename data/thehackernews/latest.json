@@ -1,7 +1,62 @@
 {
-  "fetched_at": "2026-12-03T02:20:56.919477+09:00",
+  "fetched_at": "2026-12-04T06:26:04.160687+09:00",
   "source_url": "https://feeds.feedburner.com/TheHackersNews",
   "entries": [
+    {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "date": "2026-12-03"
+    },
     {
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
       "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
@@ -196,61 +251,6 @@
       "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
       "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
       "date": "2026-11-26"
-    },
-    {
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-      "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-      "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-      "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-      "date": "2026-11-25"
     }
   ]
 }

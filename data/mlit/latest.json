@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-03T02:20:26.261680+09:00",
+  "fetched_at": "2026-12-04T06:25:35.512121+09:00",
   "source_url": "https://www.mlit.go.jp/",
   "entries": [
+    {
+      "title": "国土政策",
+      "url": "https://www.mlit.go.jp/kokudoseisaku/index.html",
+      "date": "2026-12-03"
+    },
     {
       "title": "総合政策",
       "url": "https://www.mlit.go.jp/sogoseisaku/index.html",
       "date": "2026-12-02"
-    },
-    {
-      "title": "住宅・建築",
-      "url": "https://www.mlit.go.jp/jutakukentiku/index.html",
-      "date": "2026-12-01"
     },
     {
       "title": "井林大臣会見要旨",
@@ -61,6 +61,11 @@
       "title": "井林大臣会見要旨",
       "url": "https://www.mlit.go.jp/report/interview/daijin261030.html",
       "date": "2026-10-30"
+    },
+    {
+      "title": "住宅・建築",
+      "url": "https://www.mlit.go.jp/jutakukentiku/index.html",
+      "date": "2026-12-03"
     },
     {
       "title": "水・国土",

@@ -156,3 +156,6 @@
 {"title": "[Control systems] Advantech security advisory (AV26-1221)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221", "date": "2026-12-02", "found_at": "2026-12-03T02:20:55.299725+09:00"}
 {"title": "HPE security advisory (AV26-1220)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220", "date": "2026-12-02", "found_at": "2026-12-03T02:20:55.299725+09:00"}
 {"title": "Django security advisory (AV26-1219)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219", "date": "2026-12-02", "found_at": "2026-12-03T02:20:55.299725+09:00"}
+{"title": "TeamViewer security advisory (AV26-1229)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229", "date": "2026-12-03", "found_at": "2026-12-04T06:26:02.514910+09:00"}
+{"title": "Fortra security advisory (AV26-1228)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228", "date": "2026-12-03", "found_at": "2026-12-04T06:26:02.514910+09:00"}
+{"title": "Mitel security advisory (AV26-1227)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227", "date": "2026-12-03", "found_at": "2026-12-04T06:26:02.514910+09:00"}

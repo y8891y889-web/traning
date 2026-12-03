@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-03T02:20:31.028751+09:00",
+  "fetched_at": "2026-12-04T06:25:39.023508+09:00",
   "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
   "entries": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "date": "2026-12-03"
+    },
     {
       "title": "Defense Critical Infrastructure Community Coordination Guide",
       "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
@@ -73,13 +78,13 @@
       "date": "2026-11-20"
     },
     {
-      "title": "Elecbrakes EB2, VM1, ELBC2000",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+      "title": "libumqtt",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
       "date": "2026-11-19"
     },
     {
-      "title": "libumqtt",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+      "title": "Elecbrakes EB2, VM1, ELBC2000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
       "date": "2026-11-19"
     },
     {
@@ -93,8 +98,8 @@
       "date": "2026-11-18"
     },
     {
-      "title": "Siemens SIMATIC WinCC",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
       "date": "2026-11-17"
     },
     {
@@ -133,23 +138,18 @@
       "date": "2026-11-17"
     },
     {
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "date": "2026-11-17"
-    },
-    {
       "title": "Siemens Industrial Automation Software Products",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
       "date": "2026-11-17"
     },
     {
-      "title": "Siemens Simcenter Femap",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
+      "title": "Siemens SIMATIC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
       "date": "2026-11-17"
     },
     {
-      "title": "Siemens ROS#",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
+      "title": "Siemens Simcenter Femap",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
       "date": "2026-11-17"
     }
   ]

@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-03T02:21:18.502514+09:00",
+  "fetched_at": "2026-12-04T06:26:22.309283+09:00",
   "source_url": "https://blog.talosintelligence.com/rss/",
   "entries": [
+    {
+      "title": "The Good Chocolate",
+      "url": "https://blog.talosintelligence.com/the-good-chocolate/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "date": "2026-12-03"
+    },
     {
       "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
       "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
@@ -66,16 +76,6 @@
       "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
       "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
       "date": "2026-10-31"
-    },
-    {
-      "title": "A quiet week in infosec <.<",
-      "url": "https://blog.talosintelligence.com/a-quiet-week-in-infosec/",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases",
-      "url": "https://blog.talosintelligence.com/ir-trends-q3-2026/",
-      "date": "2026-10-29"
     }
   ]
 }

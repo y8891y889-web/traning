@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-03T02:20:12.547708+09:00",
+  "fetched_at": "2026-12-04T06:25:21.584056+09:00",
   "source_url": "https://www.moj.go.jp/list_info.html",
   "entries": [
+    {
+      "title": "法務大臣閣議後記者会見の概要－令和８年１２月１日（火）",
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01197.html",
+      "date": "2026-12-01"
+    },
     {
       "title": "第78回人権週間　令和8年12月4日（金）～12月10日（木）",
       "url": "https://www.moj.go.jp/JINKEN/jinken04_00377.html",
@@ -996,11 +1001,6 @@
       "title": "法務大臣閣議後記者会見の概要－令和６年１２月１７日（火）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00569.html",
       "date": "2024-12-17"
-    },
-    {
-      "title": "法務大臣閣議後記者会見の概要－令和６年１２月１３日（金）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00568.html",
-      "date": "2024-12-13"
     }
   ]
 }

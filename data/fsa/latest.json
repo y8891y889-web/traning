@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-03T02:20:15.750867+09:00",
+  "fetched_at": "2026-12-04T06:25:24.765171+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
+      "date": "2026-12-03"
+    },
     {
       "title": "NISA口座の利用状況に関する調査結果（令和８年６月末時点）について更新しました。",
       "url": "https://www.fsa.go.jp/policy/nisa/20261002.html",
@@ -995,11 +1000,6 @@
     {
       "title": "ベースフード（株）株式外２銘柄に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/shouken/20260917/20260917-1.html",
-      "date": "2026-09-17"
-    },
-    {
-      "title": "「昭和100年」関連シンポジウムの開催について公表しました。",
-      "url": "https://www.fsa.go.jp/kouhou/showa100nen/showa100symposium.html",
       "date": "2026-09-17"
     }
   ]
