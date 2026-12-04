@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-04T06:25:18.530002+09:00",
+  "fetched_at": "2026-12-04T19:58:30.679152+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "2026年度冬季の電力需給の見通し",
+      "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/261204_jyukyu.pdf",
+      "date": "2026-12-04"
+    },
     {
       "title": "JSTと近畿経産局の連携企画でバイオものづくりの最先端を共有！「Gtex・関西バイオものづくりオンライン月例発表会特別回」を開催＆登壇情報を公開！",
       "url": "https://www.kansai.meti.go.jp/2-4bio/biomonodukuri/biomonodukuri_monthly_session_R8fy_eventinfomation.html",
@@ -275,11 +280,6 @@
     {
       "title": "第5回アジア・ゼロエミッション共同体（AZEC）での炭素市場構築に関する国際会合を広島で開催しました",
       "url": "https://www.meti.go.jp/policy/energy_environment/global_warming/azec/azec-dcm/5th_azec-dcm.html",
-      "date": "2026-07-21"
-    },
-    {
-      "title": "中部経済産業局は名古屋第4地方合同庁舎へ移転しました",
-      "url": "https://www.chubu.meti.go.jp/koho/info_2026/20260721/index.html",
       "date": "2026-07-21"
     }
   ]

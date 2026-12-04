@@ -1,9 +1,14 @@
 {
-  "fetched_at": "2026-12-04T06:26:02.897083+09:00",
+  "fetched_at": "2026-12-04T19:59:11.736726+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
     {
-      "title": "&#x3f;Yes&#x21;&#x3f;: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33574",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
       "url": "https://isc.sans.edu/diary/rss/33568",
       "date": "2026-12-03"
     },
@@ -45,11 +50,6 @@
     {
       "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
       "url": "https://isc.sans.edu/diary/rss/33556",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "url": "https://isc.sans.edu/diary/rss/33558",
       "date": "2026-11-30"
     }
   ]

@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-04T06:25:28.561469+09:00",
+  "fetched_at": "2026-12-04T19:58:37.869219+09:00",
   "source_url": "https://www.npa.go.jp/newlyarrived/index.html",
   "entries": [
+    {
+      "title": "北朝鮮人権侵害問題啓発週間（毎年12月10日から16日）について",
+      "url": "https://www.rachi.go.jp/index.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "運転免許関係情報の取扱いに係る不適正事案への対応方針について",
+      "url": "https://www.npa.go.jp/news/release/2026/20261204002.html",
+      "date": "2026-12-03"
+    },
     {
       "title": "サイバー事案の被害を対象とした事業者等向け通報・相談窓口の開設について",
       "url": "https://www.npa.go.jp/news/release/2026/20261201320.html",
@@ -61,11 +71,6 @@
       "title": "警察と金融機関との間における「情報共有型連携」の全国一元運用の開始について",
       "url": "https://www.npa.go.jp/bureau/criminal/souni/tokusyusagi/20261105.pdf",
       "date": "2026-11-05"
-    },
-    {
-      "title": "重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律に基づく対象特別要人所在施設等の指定について（第45回全国豊かな海づくり大会関係）",
-      "url": "https://www.npa.go.jp/news/release/2026/20261102001.html",
-      "date": "2026-11-02"
     }
   ]
 }
