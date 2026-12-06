@@ -1,7 +1,42 @@
 {
-  "fetched_at": "2026-12-05T12:30:03.751739+09:00",
+  "fetched_at": "2026-12-06T12:06:56.321952+09:00",
   "source_url": "https://feeds.feedburner.com/TheHackersNews",
   "entries": [
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "date": "2026-12-05"
+    },
     {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
@@ -20,11 +55,6 @@
     {
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "date": "2026-12-04"
     },
     {
@@ -221,36 +251,6 @@
       "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
       "date": "2026-11-30"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "date": "2026-11-28"
     }
   ]
 }
