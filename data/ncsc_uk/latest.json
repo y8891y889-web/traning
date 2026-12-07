@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T12:06:30.125801+09:00",
+  "fetched_at": "2026-12-07T12:12:06.790877+09:00",
   "source_url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
   "entries": [
     {
@@ -8,19 +8,14 @@
       "date": "2026-12-03"
     },
     {
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-      "date": "2026-12-02"
-    },
-    {
       "title": "Outsourced IT? Make Cyber Essentials easier",
       "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "date": "2026-12-02"
     },
     {
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "date": "2026-12-01"
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "date": "2026-12-02"
     },
     {
       "title": "NCSC statement on recent post-quantum cryptography research",
@@ -28,13 +23,18 @@
       "date": "2026-12-01"
     },
     {
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-      "date": "2026-11-24"
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "date": "2026-12-01"
     },
     {
       "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "date": "2026-11-24"
     },
     {

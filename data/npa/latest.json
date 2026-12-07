@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-06T12:06:21.271434+09:00",
+  "fetched_at": "2026-12-07T12:11:55.978736+09:00",
   "source_url": "https://www.npa.go.jp/newlyarrived/index.html",
   "entries": [
+    {
+      "title": "捜査特別報奨金に関する広告（令和８年12月７日）",
+      "url": "https://www.npa.go.jp/bureau/criminal/reward/contents118.html",
+      "date": "2026-12-07"
+    },
     {
       "title": "北朝鮮人権侵害問題啓発週間（毎年12月10日から16日）について",
       "url": "https://www.rachi.go.jp/index.html",
@@ -56,11 +61,6 @@
       "title": "犯罪統計資料(令和８年１～10月分)",
       "url": "https://www.npa.go.jp/toukei/keiji35/new_hanzai08.htm",
       "date": "2026-11-17"
-    },
-    {
-      "title": "企業等を対象とする高度な技術を悪用した不正アクセス行為に起因する大規模な個人情報等の流出事案に係る警察庁長官の指示について",
-      "url": "https://www.npa.go.jp/news/release/2026/20261106001.html",
-      "date": "2026-11-06"
     }
   ]
 }

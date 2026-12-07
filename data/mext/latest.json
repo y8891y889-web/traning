@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-06T12:06:22.762740+09:00",
+  "fetched_at": "2026-12-07T12:11:57.465308+09:00",
   "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
   "entries": [
+    {
+      "title": "令和8年12月10日 第4回南極地域観測統合推進本部輸送体制の変更を踏まえた今後の南極地域観測事業に関する特別委員会の会議案内を掲載しました",
+      "url": "https://www.mext.go.jp/a_menu/shinkou/nankyoku/detail/1422006_00073.htm",
+      "date": "2026-12-10"
+    },
     {
       "title": "関芳弘文部科学大臣記者会見録（令和8年12月4日）",
       "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00757.html",
@@ -38,11 +43,6 @@
       "date": "2026-11-17"
     },
     {
-      "title": "令和8年11月20日 第3回南極地域観測統合推進本部輸送体制の変更を踏まえた今後の南極地域観測事業に関する特別委員会の会議案内を掲載しました",
-      "url": "https://www.mext.go.jp/a_menu/shinkou/nankyoku/1285461.htm",
-      "date": "2026-11-20"
-    },
-    {
       "title": "関芳弘文部科学大臣記者会見録（令和8年11月13日）",
       "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00751.html",
       "date": "2026-11-13"
@@ -56,16 +56,6 @@
       "title": "文部科学省大臣官房人事課非常勤職員（期間業務職員（看護師））採用のお知らせ（令和9年2月1日採用）",
       "url": "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1421780_00221.html",
       "date": "2027-02-01"
-    },
-    {
-      "title": "関芳弘文部科学大臣記者会見録（令和8年11月6日）",
-      "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00749.html",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "【火山本部講演会 in 北海道】十勝岳大正泥流災害から100年～あの日を知り、明日に備える～を開催します！（令和8年12月7日）",
-      "url": "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00305.html",
-      "date": "2026-12-07"
     }
   ]
 }
