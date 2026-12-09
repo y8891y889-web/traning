@@ -1,7 +1,42 @@
 {
-  "fetched_at": "2026-12-08T16:29:13.675035+09:00",
+  "fetched_at": "2026-12-09T15:32:52.730403+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
+      "url": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "職員を募集しています。（国際関連業務に従事する職員）",
+      "url": "https://www.fsa.go.jp/common/recruit/r8/kokusai-02/kokusai-02.html",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "職員を募集しています。（国際関連業務に従事する職員）",
+      "url": "https://www.fsa.go.jp/common/recruit/r8/kokusai-01/kokusai-01.html",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
+      "url": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月１日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261201-1.html",
+      "date": "2026-12-08"
+    },
     {
       "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事要旨について公表しました。",
       "url": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html",
@@ -603,16 +638,6 @@
       "date": "2026-10-27"
     },
     {
-      "title": "職員を募集しています。（国際関連業務に従事する職員）",
-      "url": "https://www.fsa.go.jp/common/recruit/r8/kokusai-01/kokusai-01.html",
-      "date": "2026-10-26"
-    },
-    {
-      "title": "職員を募集しています。（国際関連業務に従事する職員）",
-      "url": "https://www.fsa.go.jp/common/recruit/r8/kokusai-02/kokusai-02.html",
-      "date": "2026-10-26"
-    },
-    {
       "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年10月９日）について掲載しました。",
       "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261009-1.html",
       "date": "2026-10-26"
@@ -976,31 +1001,6 @@
       "title": "経営強化計画等の履行状況（令和８年３月期）について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20260925/20260925-3.html",
       "date": "2026-09-25"
-    },
-    {
-      "title": "経営強化計画等について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20260925.html",
-      "date": "2026-09-25"
-    },
-    {
-      "title": "実施計画の履行状況（令和８年３月期）について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20260925/20260925-2.html",
-      "date": "2026-09-25"
-    },
-    {
-      "title": "「AI時代を見据えたオンチェーン金融フォーラム」について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/singi/20260925.html",
-      "date": "2026-09-25"
-    },
-    {
-      "title": "企業会計審議会監査部会（第57回）の開催について掲載しました。",
-      "url": "https://www.fsa.go.jp/news/r8/singi/20261002_kansa.html",
-      "date": "2026-09-25"
-    },
-    {
-      "title": "金融審議会「保険制度ワーキング・グループ」（第１回）の開催について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/singi/20260924.html",
-      "date": "2026-09-24"
     }
   ]
 }

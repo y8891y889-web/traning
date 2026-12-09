@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-08T16:29:23.627705+09:00",
+  "fetched_at": "2026-12-09T15:33:05.943434+09:00",
   "source_url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
   "entries": [
+    {
+      "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+      "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+      "date": "2026-12-08"
+    },
     {
       "title": "Cryptographic agility: part of your PQC migration",
       "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
@@ -96,11 +101,6 @@
       "title": "Incident affecting ASOS customers",
       "url": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
       "date": "2026-10-06"
-    },
-    {
-      "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
-      "url": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
-      "date": "2026-09-28"
     }
   ]
 }

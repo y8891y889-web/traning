@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-08T16:30:14.135330+09:00",
+  "fetched_at": "2026-12-09T15:33:54.957518+09:00",
   "source_url": "https://blog.talosintelligence.com/rss/",
   "entries": [
+    {
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "date": "2026-12-08"
+    },
     {
       "title": "The Good Chocolate",
       "url": "https://blog.talosintelligence.com/the-good-chocolate/",
@@ -71,11 +76,6 @@
       "title": "Bring a tent, I've got the coffee: Lessons from it-sa",
       "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/",
       "date": "2026-11-05"
-    },
-    {
-      "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
-      "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
-      "date": "2026-10-31"
     }
   ]
 }

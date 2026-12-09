@@ -1,16 +1,21 @@
 {
-  "fetched_at": "2026-12-08T16:29:07.675138+09:00",
+  "fetched_at": "2026-12-09T15:32:47.754471+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "令和8年度緑化優良工場等経済産業大臣表彰を行います",
+      "url": "https://www.meti.go.jp/policy/local_economy/koujourittihou/ryokukahyousyou/r8_ryokukayuuryoukoujoutou.html",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "バイオものづくりの最先端を共有！「関西バイオものづくりオンライン月例発表会」第8回（12月回）は12月17日開催です！",
+      "url": "https://www.kansai.meti.go.jp/2-4bio/biomonodukuri/biomonodukuri_monthly_session_R8fy_eventinfomation.html",
+      "date": "2026-12-09"
+    },
     {
       "title": "2026年度冬季の電力需給の見通し",
       "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/261204_jyukyu.pdf",
       "date": "2026-12-04"
-    },
-    {
-      "title": "JSTと近畿経産局の連携企画でバイオものづくりの最先端を共有！「Gtex・関西バイオものづくりオンライン月例発表会特別回」を開催＆登壇情報を公開！",
-      "url": "https://www.kansai.meti.go.jp/2-4bio/biomonodukuri/biomonodukuri_monthly_session_R8fy_eventinfomation.html",
-      "date": "2026-12-01"
     },
     {
       "title": "2026年度冬季の電力需給の見通し（11月27日公表）",
@@ -271,16 +276,6 @@
       "title": "令和8年度共生社会デザイン研修～合理的配慮と雇用率引上げへの対応～の受講生を募集します※8月6日(木曜日)17時締切",
       "url": "https://www.meti.go.jp/policy/economy/jinzai/shougai/r8kensyu.html",
       "date": "2026-07-24"
-    },
-    {
-      "title": "IP360補助金第一回公募の採択結果を公表しました",
-      "url": "https://www.meti.go.jp/policy/mono_info_service/contents/2026/saitaku/list.html",
-      "date": "2026-07-23"
-    },
-    {
-      "title": "第5回アジア・ゼロエミッション共同体（AZEC）での炭素市場構築に関する国際会合を広島で開催しました",
-      "url": "https://www.meti.go.jp/policy/energy_environment/global_warming/azec/azec-dcm/5th_azec-dcm.html",
-      "date": "2026-07-21"
     }
   ]
 }

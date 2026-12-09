@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-08T16:29:52.156196+09:00",
+  "fetched_at": "2026-12-09T15:33:33.186411+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33590",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "date": "2026-12-08"
+    },
     {
       "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
       "url": "https://isc.sans.edu/diary/rss/33586",
@@ -40,16 +50,6 @@
     {
       "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
       "url": "https://isc.sans.edu/diary/rss/33568",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33546",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33572",
       "date": "2026-12-03"
     }
   ]
