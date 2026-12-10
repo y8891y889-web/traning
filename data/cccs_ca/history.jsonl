@@ -168,3 +168,6 @@
 {"title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243", "date": "2026-12-08", "found_at": "2026-12-09T15:33:32.827884+09:00"}
 {"title": "Ivanti security advisory (AV26-1242)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242", "date": "2026-12-08", "found_at": "2026-12-09T15:33:32.827884+09:00"}
 {"title": "Qualcomm security advisory (AV26-1241)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241", "date": "2026-12-08", "found_at": "2026-12-09T15:33:32.827884+09:00"}
+{"title": "Grafana security advisory (AV26-1252)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252", "date": "2026-12-09", "found_at": "2026-12-10T19:16:31.827562+09:00"}
+{"title": "Fortra security advisory (AV26-1251)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251", "date": "2026-12-09", "found_at": "2026-12-10T19:16:31.827562+09:00"}
+{"title": "Cisco security advisory (AV26-1250)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250", "date": "2026-12-09", "found_at": "2026-12-10T19:16:31.827562+09:00"}

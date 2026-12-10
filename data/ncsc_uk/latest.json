@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-09T15:33:05.943434+09:00",
+  "fetched_at": "2026-12-10T19:16:06.445362+09:00",
   "source_url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
   "entries": [
+    {
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "date": "2026-12-09"
+    },
     {
       "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
       "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
@@ -23,23 +28,23 @@
       "date": "2026-12-02"
     },
     {
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "date": "2026-12-01"
-    },
-    {
       "title": "NCSC statement on recent post-quantum cryptography research",
       "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "date": "2026-12-01"
     },
     {
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-      "date": "2026-11-24"
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "date": "2026-12-01"
     },
     {
       "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "date": "2026-11-24"
     },
     {
@@ -53,13 +58,13 @@
       "date": "2026-11-11"
     },
     {
-      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
-      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+      "title": "Artificial intelligence and cyber intrusion",
+      "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
       "date": "2026-11-03"
     },
     {
-      "title": "Artificial intelligence and cyber intrusion",
-      "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
       "date": "2026-11-03"
     },
     {
@@ -78,13 +83,13 @@
       "date": "2026-10-20"
     },
     {
-      "title": "Post-quantum updates to our TLS guidance",
-      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+      "title": "Using TLS to protect data",
+      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
       "date": "2026-10-15"
     },
     {
-      "title": "Using TLS to protect data",
-      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
+      "title": "Post-quantum updates to our TLS guidance",
+      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
       "date": "2026-10-15"
     },
     {
@@ -96,11 +101,6 @@
       "title": "China-linked malicious actors called out by UK and international partners for targeting sensitive data globally",
       "url": "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data",
       "date": "2026-10-08"
-    },
-    {
-      "title": "Incident affecting ASOS customers",
-      "url": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
-      "date": "2026-10-06"
     }
   ]
 }

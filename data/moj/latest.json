@@ -1,16 +1,21 @@
 {
-  "fetched_at": "2026-12-09T15:32:50.343171+09:00",
+  "fetched_at": "2026-12-10T19:15:50.751507+09:00",
   "source_url": "https://www.moj.go.jp/list_info.html",
   "entries": [
     {
-      "title": "法務大臣閣議後記者会見の概要－令和８年１２月４日（金）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01199.html",
-      "date": "2026-12-04"
+      "title": "司法書士法第３条第２項第２号の法務大臣の認定（令和８年１２月１０日付け）について（報道発表資料）",
+      "url": "https://www.moj.go.jp/MINJI/minji05_00805.html",
+      "date": "2026-12-10"
     },
     {
       "title": "法務大臣閣議後記者会見の概要－令和８年１２月８日（火）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01198.html",
       "date": "2026-12-08"
+    },
+    {
+      "title": "法務大臣閣議後記者会見の概要－令和８年１２月４日（金）",
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01199.html",
+      "date": "2026-12-04"
     },
     {
       "title": "日ASEAN知財グッドプラクティスセミナー2026（ASEAN-Japan Good Practice Seminar on Intellectual Property 2026）を開催しました（令和８年１１月３０日、１２月１日）。",
@@ -996,11 +1001,6 @@
       "title": "法務大臣臨時記者会見の概要－令和６年１２月２５日（水）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00572.html",
       "date": "2024-12-25"
-    },
-    {
-      "title": "法務大臣閣議後記者会見の概要－令和６年１２月２４日（火）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00571.html",
-      "date": "2024-12-24"
     }
   ]
 }

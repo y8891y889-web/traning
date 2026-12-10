@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-09T15:33:00.542041+09:00",
+  "fetched_at": "2026-12-10T19:16:00.551464+09:00",
   "source_url": "https://www.jogmec.go.jp/news/information/index.html",
   "entries": [
+    {
+      "title": "2026年12月9日[お知らせ]地熱の魅力を楽しく発信！\n「地熱シンポジウム in 福岡　―笑って学べるフェス、到来！―」開催報告",
+      "url": "https://www.jogmec.go.jp/news/information/information_00723.html",
+      "date": "2026-12-09"
+    },
     {
       "title": "2026年12月2日[お知らせ]豪州ニューサウスウェールズ州政府との石炭セミナー",
       "url": "https://www.jogmec.go.jp/news/information/information_00722.html",
@@ -11,11 +16,6 @@
       "title": "2026年11月27日[お知らせ]菊間国家石油備蓄基地における総合防災訓練の実施について",
       "url": "https://www.jogmec.go.jp/news/information/information_00721.html",
       "date": "2026-11-27"
-    },
-    {
-      "title": "2026年11月24日[お知らせ]七尾国家石油ガス備蓄基地における\n令和8年度国家備蓄石油ガス放出訓練の実施について",
-      "url": "https://www.jogmec.go.jp/news/information/information_00720.html",
-      "date": "2026-11-24"
     }
   ]
 }

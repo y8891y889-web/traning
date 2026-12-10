@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-09T15:33:33.186411+09:00",
+  "fetched_at": "2026-12-10T19:16:32.157754+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33594",
+      "date": "2026-12-09"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
       "url": "https://isc.sans.edu/diary/rss/33590",
@@ -41,16 +51,6 @@
       "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
       "url": "https://isc.sans.edu/diary/rss/33576",
       "date": "2026-12-04"
-    },
-    {
-      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33574",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "date": "2026-12-03"
     }
   ]
 }

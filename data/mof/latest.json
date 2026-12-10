@@ -1,16 +1,41 @@
 {
-  "fetched_at": "2026-12-09T15:32:49.573717+09:00",
+  "fetched_at": "2026-12-10T19:15:49.439479+09:00",
   "source_url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
   "entries": [
+    {
+      "title": "国債5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "国債エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "国債5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "国債5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "国債20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "国債国債金利情報(令和8年12月9日)(CSV:1KB)",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "date": "2026-12-09"
+    },
     {
       "title": "関税制度関税・外国為替等審議会　関税分科会（令和8年11月6日開催）議事録",
       "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
       "date": "2026-11-06"
-    },
-    {
-      "title": "国債国債金利情報(令和8年12月8日)(CSV:1KB)",
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "date": "2026-12-08"
     },
     {
       "title": "会見等片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月8日(火曜日))",

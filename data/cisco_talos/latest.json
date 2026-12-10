@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-09T15:33:54.957518+09:00",
+  "fetched_at": "2026-12-10T19:16:54.729221+09:00",
   "source_url": "https://blog.talosintelligence.com/rss/",
   "entries": [
+    {
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "date": "2026-12-10"
+    },
     {
       "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
       "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
@@ -71,11 +76,6 @@
       "title": "Microsoft Patch Tuesday for November 2026 — Snort rules and prominent vulnerabilities",
       "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/",
       "date": "2026-11-11"
-    },
-    {
-      "title": "Bring a tent, I've got the coffee: Lessons from it-sa",
-      "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/",
-      "date": "2026-11-05"
     }
   ]
 }

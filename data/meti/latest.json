@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-09T15:32:47.754471+09:00",
+  "fetched_at": "2026-12-10T19:15:45.876622+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "毎年12月10日から16日は北朝鮮人権侵害問題啓発週間です",
+      "url": "https://www.rachi.go.jp/index.html",
+      "date": "2026-12-10"
+    },
     {
       "title": "令和8年度緑化優良工場等経済産業大臣表彰を行います",
       "url": "https://www.meti.go.jp/policy/local_economy/koujourittihou/ryokukahyousyou/r8_ryokukayuuryoukoujoutou.html",
@@ -270,11 +275,6 @@
     {
       "title": "2026年度夏季の電力需給の見通し（7月24日公表）",
       "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/260724_jyukyu.pdf",
-      "date": "2026-07-24"
-    },
-    {
-      "title": "令和8年度共生社会デザイン研修～合理的配慮と雇用率引上げへの対応～の受講生を募集します※8月6日(木曜日)17時締切",
-      "url": "https://www.meti.go.jp/policy/economy/jinzai/shougai/r8kensyu.html",
       "date": "2026-07-24"
     }
   ]
