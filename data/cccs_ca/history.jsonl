@@ -171,3 +171,6 @@
 {"title": "Grafana security advisory (AV26-1252)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252", "date": "2026-12-09", "found_at": "2026-12-10T19:16:31.827562+09:00"}
 {"title": "Fortra security advisory (AV26-1251)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251", "date": "2026-12-09", "found_at": "2026-12-10T19:16:31.827562+09:00"}
 {"title": "Cisco security advisory (AV26-1250)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250", "date": "2026-12-09", "found_at": "2026-12-10T19:16:31.827562+09:00"}
+{"title": "Microsoft security advisory (AV26-1260)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260", "date": "2026-12-10", "found_at": "2026-12-11T20:29:08.931669+09:00"}
+{"title": "SolarWinds security advisory (AV26-1259)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259", "date": "2026-12-10", "found_at": "2026-12-11T20:29:08.931669+09:00"}
+{"title": "Fortinet security advisory (AV26-1256) – Update 1", "url": "https://www.cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256", "date": "2026-12-10", "found_at": "2026-12-11T20:29:08.931669+09:00"}

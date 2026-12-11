@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-10T19:15:45.876622+09:00",
+  "fetched_at": "2026-12-11T20:28:20.224850+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "2026年度冬季の電力需給の見通し（12月11日公表）",
+      "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/261211_jyukyu.pdf",
+      "date": "2026-12-11"
+    },
     {
       "title": "毎年12月10日から16日は北朝鮮人権侵害問題啓発週間です",
       "url": "https://www.rachi.go.jp/index.html",
@@ -271,11 +276,6 @@
       "title": "特許行政年次報告書2026年版をとりまとめました",
       "url": "https://www.jpo.go.jp/resources/report/nenji/2026/matome.html",
       "date": "2026-07-27"
-    },
-    {
-      "title": "2026年度夏季の電力需給の見通し（7月24日公表）",
-      "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/260724_jyukyu.pdf",
-      "date": "2026-07-24"
     }
   ]
 }

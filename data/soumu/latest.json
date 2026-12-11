@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-10T19:15:53.565475+09:00",
+  "fetched_at": "2026-12-11T20:28:27.567937+09:00",
   "source_url": "https://www.soumu.go.jp/toukei/snews_back.html",
   "entries": [
+    {
+      "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html",
+      "date": "2026-12-11"
+    },
     {
       "title": "家計調査報告（二人以上の世帯）2026年（令和8年）10月分",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000297.html",
@@ -496,11 +501,6 @@
       "title": "家計調査報告（二人以上の世帯）2025年（令和7年）10月分",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000278.html",
       "date": "2025-12-05"
-    },
-    {
-      "title": "2020年基準 消費者物価指数 東京都区部 2025年(令和7年)11月分(中旬速報値)",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000331.html",
-      "date": "2025-11-28"
     }
   ]
 }

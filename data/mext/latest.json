@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-10T19:15:57.996873+09:00",
+  "fetched_at": "2026-12-11T20:28:33.268047+09:00",
   "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
   "entries": [
+    {
+      "title": "関芳弘文部科学大臣記者会見録（令和8年12月11日）",
+      "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00759.html",
+      "date": "2026-12-11"
+    },
     {
       "title": "【地震本部講演会 in 大阪】足元の地震を知る～活断層研究と防災への備え～を開催します！（令和9年2月1日）",
       "url": "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00312.html",
@@ -66,16 +71,6 @@
       "title": "関芳弘文部科学大臣記者会見録（令和8年11月13日）",
       "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00751.html",
       "date": "2026-11-13"
-    },
-    {
-      "title": "関芳弘文部科学大臣記者会見録（令和8年11月10日）",
-      "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00750.html",
-      "date": "2026-11-10"
-    },
-    {
-      "title": "文部科学省大臣官房人事課非常勤職員（期間業務職員（看護師））採用のお知らせ（令和9年2月1日採用）",
-      "url": "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1421780_00221.html",
-      "date": "2027-02-01"
     }
   ]
 }
