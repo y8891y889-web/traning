@@ -174,3 +174,5 @@
 {"title": "Microsoft security advisory (AV26-1260)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260", "date": "2026-12-10", "found_at": "2026-12-11T20:29:08.931669+09:00"}
 {"title": "SolarWinds security advisory (AV26-1259)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259", "date": "2026-12-10", "found_at": "2026-12-11T20:29:08.931669+09:00"}
 {"title": "Fortinet security advisory (AV26-1256) – Update 1", "url": "https://www.cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256", "date": "2026-12-10", "found_at": "2026-12-11T20:29:08.931669+09:00"}
+{"title": "PostgreSQL security advisory (AV26-1262)", "url": "https://www.cyber.gc.ca/en/node/8630", "date": "2026-12-11", "found_at": "2026-12-12T20:47:11.958424+09:00"}
+{"title": "MongoDB security advisory (AV26-1261)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261", "date": "2026-12-11", "found_at": "2026-12-12T20:47:11.958424+09:00"}

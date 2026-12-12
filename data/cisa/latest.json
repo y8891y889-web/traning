@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-11T20:28:43.028543+09:00",
+  "fetched_at": "2026-12-12T20:46:46.865247+09:00",
   "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
   "entries": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "date": "2026-12-11"
+    },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -43,8 +48,8 @@
       "date": "2026-12-10"
     },
     {
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "date": "2026-12-10"
     },
     {
@@ -58,18 +63,8 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "date": "2026-12-08"
-    },
-    {
       "title": "CISA Malcolm",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Siemens Industrial Edge",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
       "date": "2026-12-08"
     },
     {
@@ -83,11 +78,6 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Siemens Mendix Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "date": "2026-12-08"
-    },
-    {
       "title": "Siemens Mendix OIDC Provider",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
       "date": "2026-12-08"
@@ -95,6 +85,21 @@
     {
       "title": "CEFALY Connected",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Siemens Industrial Edge",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
       "date": "2026-12-08"
     },
     {
@@ -146,11 +151,6 @@
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "date": "2026-11-27"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-25"
     }
   ]
 }

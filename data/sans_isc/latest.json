@@ -1,15 +1,25 @@
 {
-  "fetched_at": "2026-12-11T20:29:09.177928+09:00",
+  "fetched_at": "2026-12-12T20:47:12.430297+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
     {
-      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33606",
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33616",
       "date": "2026-12-11"
     },
     {
       "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
       "url": "https://isc.sans.edu/diary/rss/33604",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33608",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33606",
       "date": "2026-12-11"
     },
     {
@@ -41,16 +51,6 @@
       "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
       "url": "https://isc.sans.edu/diary/rss/33590",
       "date": "2026-12-09"
-    },
-    {
-      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-      "url": "https://isc.sans.edu/diary/rss/33588",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
-      "url": "https://isc.sans.edu/diary/rss/33586",
-      "date": "2026-12-08"
     }
   ]
 }

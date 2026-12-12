@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T20:28:43.284922+09:00",
+  "fetched_at": "2026-12-12T20:46:46.969518+09:00",
   "source_url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
   "entries": [
     {
@@ -18,13 +18,13 @@
       "date": "2026-12-03"
     },
     {
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "date": "2026-12-02"
     },
     {
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "date": "2026-12-02"
     },
     {
