@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2026-12-13T18:30:49.109601+09:00",
+  "fetched_at": "2026-12-14T18:55:25.537950+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/singi/20261221.html",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第７回）議事録について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20261118.html",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月４日）：金融庁",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261204-1.html",
+      "date": "2026-12-14"
+    },
     {
       "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
       "url": "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html",
@@ -981,26 +1001,6 @@
       "title": "「金融サービス利用者相談室」におけるナビダイヤルについて更新しました。",
       "url": "https://www.fsa.go.jp/news/20/sonota/20090331-3.html",
       "date": "2026-10-01"
-    },
-    {
-      "title": "「経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく特定社会基盤事業者の指定等に関する内閣府令の一部を改正する内閣府令（案）」等について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261001/20261001.html",
-      "date": "2026-10-01"
-    },
-    {
-      "title": "令和８年台風第18号に伴う災害等に対する金融上の措置について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20260930.html",
-      "date": "2026-09-30"
-    },
-    {
-      "title": "「銀行法施行規則等の一部を改正する内閣府令」等について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20260930/20260930.html",
-      "date": "2026-09-30"
-    },
-    {
-      "title": "金融審議会「保険制度ワーキング・グループ」（第１回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261001.html",
-      "date": "2026-09-30"
     }
   ]
 }

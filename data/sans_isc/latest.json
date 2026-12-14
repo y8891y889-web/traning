@@ -1,7 +1,22 @@
 {
-  "fetched_at": "2026-12-13T18:31:29.864134+09:00",
+  "fetched_at": "2026-12-14T18:56:00.467753+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33622",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33620",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "url": "https://isc.sans.edu/diary/rss/33618",
+      "date": "2026-12-13"
+    },
     {
       "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
       "url": "https://isc.sans.edu/diary/rss/33616",
@@ -36,21 +51,6 @@
       "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
       "url": "https://isc.sans.edu/diary/rss/33598",
       "date": "2026-12-10"
-    },
-    {
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33592",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33594",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33590",
-      "date": "2026-12-09"
     }
   ]
 }
