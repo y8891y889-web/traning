@@ -1,7 +1,52 @@
 {
-  "fetched_at": "2026-12-14T18:55:25.537950+09:00",
+  "fetched_at": "2026-12-16T00:58:03.400319+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
+      "url": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」報告について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "金融審議会「保険制度ワーキング・グループ」報告について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/bis/20261215/20261215.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/fsf/20261215/20261215.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "地域銀行の令和８年９月期決算の概要について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "主要行等の令和８年９月期決算の概要について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "令和８年犯収法改正に係る規則（案）に対するパブリックコメントの実施について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html",
+      "date": "2026-12-15"
+    },
     {
       "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）の開催について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/singi/20261221.html",
@@ -956,51 +1001,6 @@
       "title": "アジア地域ファンド・パスポート「2025年 年次報告書」の公表について掲載しました。",
       "url": "https://www.fsa.go.jp/inter/arfp/index.html",
       "date": "2026-10-05"
-    },
-    {
-      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第２回）の開催について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/singi/20261009.html",
-      "date": "2026-10-02"
-    },
-    {
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年９月11日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20260911-1.html",
-      "date": "2026-10-02"
-    },
-    {
-      "title": "片山財務大臣兼内閣府特命担当大臣臨時閣議後記者会見の概要（令和８年９月15日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20260915-1.html",
-      "date": "2026-10-02"
-    },
-    {
-      "title": "片山財務大臣兼内閣府特命担当大臣臨時閣議後記者会見の概要（令和８年９月17日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20260917-1.html",
-      "date": "2026-10-02"
-    },
-    {
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年９月18日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20260918-1.html",
-      "date": "2026-10-02"
-    },
-    {
-      "title": "令和８年台風第25号に伴う災害等に対する金融上の措置について更新しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20260924.html",
-      "date": "2026-10-01"
-    },
-    {
-      "title": "バーゼル銀行監督委員会による「バーゼルIIIモニタリングレポート」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261001/20261001.html",
-      "date": "2026-10-01"
-    },
-    {
-      "title": "企業会計審議会監査部会（第57回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kansa/20261002/261002.html",
-      "date": "2026-10-01"
-    },
-    {
-      "title": "「金融サービス利用者相談室」におけるナビダイヤルについて更新しました。",
-      "url": "https://www.fsa.go.jp/news/20/sonota/20090331-3.html",
-      "date": "2026-10-01"
     }
   ]
 }

@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-14T18:55:25.296455+09:00",
+  "fetched_at": "2026-12-16T00:58:03.020374+09:00",
   "source_url": "https://www.soumu.go.jp/toukei/snews_back.html",
   "entries": [
+    {
+      "title": "2026年（令和8年）科学技術研究調査結果",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000351.html",
+      "date": "2026-12-15"
+    },
     {
       "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html",
@@ -496,11 +501,6 @@
       "title": "2025年（令和7年）科学技術研究調査結果",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000326.html",
       "date": "2025-12-12"
-    },
-    {
-      "title": "家計調査報告（二人以上の世帯）2025年（令和7年）10月分",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000278.html",
-      "date": "2025-12-05"
     }
   ]
 }

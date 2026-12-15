@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-14T18:56:00.467753+09:00",
+  "fetched_at": "2026-12-16T00:58:41.235749+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33626",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33624",
+      "date": "2026-12-15"
+    },
     {
       "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
       "url": "https://isc.sans.edu/diary/rss/33622",
@@ -41,16 +51,6 @@
       "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
       "url": "https://isc.sans.edu/diary/rss/33602",
       "date": "2026-12-11"
-    },
-    {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33600",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33598",
-      "date": "2026-12-10"
     }
   ]
 }

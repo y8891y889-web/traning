@@ -176,3 +176,6 @@
 {"title": "Fortinet security advisory (AV26-1256) – Update 1", "url": "https://www.cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256", "date": "2026-12-10", "found_at": "2026-12-11T20:29:08.931669+09:00"}
 {"title": "PostgreSQL security advisory (AV26-1262)", "url": "https://www.cyber.gc.ca/en/node/8630", "date": "2026-12-11", "found_at": "2026-12-12T20:47:11.958424+09:00"}
 {"title": "MongoDB security advisory (AV26-1261)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261", "date": "2026-12-11", "found_at": "2026-12-12T20:47:11.958424+09:00"}
+{"title": "Progress security advisory (AV26-1265)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265", "date": "2026-12-14", "found_at": "2026-12-16T00:58:40.774307+09:00"}
+{"title": "Red Hat security advisory (AV26-1264)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264", "date": "2026-12-14", "found_at": "2026-12-16T00:58:40.774307+09:00"}
+{"title": "Dell security advisory (AV26-1263)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263", "date": "2026-12-14", "found_at": "2026-12-16T00:58:40.774307+09:00"}
