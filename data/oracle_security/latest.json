@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-16T00:59:20.056996+09:00",
+  "fetched_at": "2026-12-16T18:45:37.661631+09:00",
   "source_url": "https://www.oracle.com/security-alerts/public-vuln-to-advisory-mapping.html",
   "entries": [
+    {
+      "title": "Oracle Critical Security Patch Update December 2026",
+      "url": "https://www.oracle.com/security-alerts/cspudec2026.html",
+      "date": null
+    },
     {
       "title": "Oracle Critical Security Patch Update November 2026",
       "url": "https://www.oracle.com/security-alerts/cspunov2026.html",

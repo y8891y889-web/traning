@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-16T00:58:05.977755+09:00",
+  "fetched_at": "2026-12-16T18:44:28.613501+09:00",
   "source_url": "https://www.npa.go.jp/newlyarrived/index.html",
   "entries": [
+    {
+      "title": "交通事故統計月報（令和８年11月末）",
+      "url": "https://www.npa.go.jp/news/release/2026/20261216001jiko0811.html",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "犯罪統計資料(令和８年１～11月分)",
+      "url": "https://www.npa.go.jp/toukei/keiji35/new_hanzai08.htm",
+      "date": "2026-12-16"
+    },
     {
       "title": "ランサムウェアグループ「AKIRA」が利用するインフラの運営者の身柄拘束に関するユーロポールのプレスリリースについて",
       "url": "https://www.npa.go.jp/news/release/2026/20261208001.html",
@@ -60,11 +70,6 @@
     {
       "title": "交通事故統計月報（令和８年10月末）",
       "url": "https://www.npa.go.jp/news/release/2026/20261117001jiko0810.html",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "犯罪統計資料(令和８年１～10月分)",
-      "url": "https://www.npa.go.jp/toukei/keiji35/new_hanzai08.htm",
       "date": "2026-11-17"
     }
   ]

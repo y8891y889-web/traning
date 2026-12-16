@@ -179,3 +179,6 @@
 {"title": "Progress security advisory (AV26-1265)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265", "date": "2026-12-14", "found_at": "2026-12-16T00:58:40.774307+09:00"}
 {"title": "Red Hat security advisory (AV26-1264)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264", "date": "2026-12-14", "found_at": "2026-12-16T00:58:40.774307+09:00"}
 {"title": "Dell security advisory (AV26-1263)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263", "date": "2026-12-14", "found_at": "2026-12-16T00:58:40.774307+09:00"}
+{"title": "Mozilla security advisory (AV26-1268)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268", "date": "2026-12-15", "found_at": "2026-12-16T18:45:04.795409+09:00"}
+{"title": "VMware security advisory (AV26-1203) – Update 1", "url": "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203", "date": "2026-12-15", "found_at": "2026-12-16T18:45:04.795409+09:00"}
+{"title": "GitLab security advisory (AV26-1267)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267", "date": "2026-12-15", "found_at": "2026-12-16T18:45:04.795409+09:00"}

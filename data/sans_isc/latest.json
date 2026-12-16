@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-16T00:58:41.235749+09:00",
+  "fetched_at": "2026-12-16T18:45:05.032382+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33630",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33628",
+      "date": "2026-12-16"
+    },
     {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "url": "https://isc.sans.edu/diary/rss/33626",
@@ -40,16 +50,6 @@
     {
       "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
       "url": "https://isc.sans.edu/diary/rss/33608",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33606",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33602",
       "date": "2026-12-11"
     }
   ]
