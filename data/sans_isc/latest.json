@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-16T18:45:05.032382+09:00",
+  "fetched_at": "2026-12-17T11:08:38.686536+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33632",
+      "date": "2026-12-16"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
       "url": "https://isc.sans.edu/diary/rss/33630",
@@ -45,11 +50,6 @@
     {
       "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
       "url": "https://isc.sans.edu/diary/rss/33604",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33608",
       "date": "2026-12-11"
     }
   ]

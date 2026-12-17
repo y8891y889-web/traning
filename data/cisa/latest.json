@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-16T18:44:39.158950+09:00",
+  "fetched_at": "2026-12-17T11:08:14.082466+09:00",
   "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
   "entries": [
+    {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-16"
+    },
     {
       "title": "Siemens Polarion",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
@@ -111,11 +116,6 @@
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "date": "2026-12-11"
-    },
-    {
-      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-      "date": "2026-12-10"
     },
     {
       "title": "Systerel S2OPC",
