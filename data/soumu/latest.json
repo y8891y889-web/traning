@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-17T11:08:00.469003+09:00",
+  "fetched_at": "2026-12-18T10:18:39.419312+09:00",
   "source_url": "https://www.soumu.go.jp/toukei/snews_back.html",
   "entries": [
+    {
+      "title": "2025年基準 消費者物価指数 全国 2026年(令和8年)11月分",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "2026年（令和8年）科学技術研究調査結果",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000351.html",
@@ -496,11 +501,6 @@
       "title": "2020年基準 消費者物価指数 全国 2025年(令和7年)11月分",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000333.html",
       "date": "2025-12-19"
-    },
-    {
-      "title": "2025年（令和7年）科学技術研究調査結果",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000326.html",
-      "date": "2025-12-12"
     }
   ]
 }

@@ -1,7 +1,22 @@
 {
-  "fetched_at": "2026-12-17T11:08:04.235871+09:00",
+  "fetched_at": "2026-12-18T10:18:42.994948+09:00",
   "source_url": "https://www.npa.go.jp/newlyarrived/index.html",
   "entries": [
+    {
+      "title": "令和８年中の月別自殺者数について（11月末の暫定値）",
+      "url": "https://www.npa.go.jp/news/release/2026/20261211002.html",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "「ストーカー行為等の規制等の在り方に関する有識者検討会」ページの更新について",
+      "url": "https://www.npa.go.jp/bureau/safetylife/stalker/index.html",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "国際詐欺対策会議（International Conference on Combating Fraud）の実施結果について",
+      "url": "https://www.npa.go.jp/bureau/sosikihanzai/tokushusagi.html",
+      "date": "2026-12-17"
+    },
     {
       "title": "交通事故統計月報（令和８年11月末）",
       "url": "https://www.npa.go.jp/news/release/2026/20261216001jiko0811.html",
@@ -53,24 +68,9 @@
       "date": "2026-12-01"
     },
     {
-      "title": "「ストーカー行為等の規制等の在り方に関する有識者検討会」ページの更新について",
-      "url": "https://www.npa.go.jp/bureau/safetylife/stalker/index.html",
-      "date": "2026-11-21"
-    },
-    {
       "title": "山口県宇部市の旧長生炭鉱で亡くなった方々の遺族を探しています。",
       "url": "https://www.npa.go.jp/news/other/index.html",
       "date": "2026-11-18"
-    },
-    {
-      "title": "令和８年中の月別自殺者数について（10月末の暫定値）",
-      "url": "https://www.npa.go.jp/news/release/2026/20261111001.html",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "交通事故統計月報（令和８年10月末）",
-      "url": "https://www.npa.go.jp/news/release/2026/20261117001jiko0810.html",
-      "date": "2026-11-17"
     }
   ]
 }

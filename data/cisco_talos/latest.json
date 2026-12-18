@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-17T11:08:58.535848+09:00",
+  "fetched_at": "2026-12-18T10:19:38.461279+09:00",
   "source_url": "https://blog.talosintelligence.com/rss/",
   "entries": [
+    {
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "date": "2026-12-17"
+    },
     {
       "title": "Bridging PR and cyber research with Blake Thompson Heuer",
       "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
@@ -70,11 +75,6 @@
     {
       "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
       "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
-      "url": "https://blog.talosintelligence.com/java4shell/",
       "date": "2026-11-18"
     }
   ]

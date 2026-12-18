@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2026-12-17T11:08:38.686536+09:00",
+  "fetched_at": "2026-12-18T10:19:17.494432+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Thank You Dr. J&#x21;, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33638",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33634",
+      "date": "2026-12-17"
+    },
     {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
       "url": "https://isc.sans.edu/diary/rss/33632",
@@ -31,26 +51,6 @@
       "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
       "url": "https://isc.sans.edu/diary/rss/33622",
       "date": "2026-12-14"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-      "url": "https://isc.sans.edu/diary/rss/33620",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33616",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33604",
-      "date": "2026-12-11"
     }
   ]
 }

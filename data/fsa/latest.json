@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-17T11:08:01.539585+09:00",
+  "fetched_at": "2026-12-18T10:18:40.024827+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "「AI等の健全な利活用の推進に関する研究会」（第２回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html",
+      "date": "2026-12-17"
+    },
     {
       "title": "金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
       "url": "https://www.fsa.go.jp/inter/fsf/20261216/20261216.html",
@@ -995,11 +1000,6 @@
     {
       "title": "令和８年熊本地震関連情報に関する特設ページを更新しました。",
       "url": "https://www.fsa.go.jp/ordinary/earthquake202607/press.html",
-      "date": "2026-10-05"
-    },
-    {
-      "title": "令和８年熊本地震に伴う在留期間の延長について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261005-2/20261005-2.html",
       "date": "2026-10-05"
     }
   ]
