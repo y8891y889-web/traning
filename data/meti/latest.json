@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-18T10:18:33.485197+09:00",
+  "fetched_at": "2026-12-19T10:07:02.441809+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "2026年度冬季の電力需給の見通し（12月18日公表）",
+      "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/261218_jyukyu.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "「BioManufacturing KANSAI 2027」を開催します！（参加登録を開始しました。）",
+      "url": "https://www.kansai.meti.go.jp/2-4bio/biomonodukuri/BioManufacturing_KANSAI_2027.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "「日本ネイチャーポジティブコンソーシアム」の設立と会員募集を開始します（環境省、農林水産省、国土交通省 同時発表）",
       "url": "https://www.env.go.jp/press/press_05918.html",
@@ -271,11 +281,6 @@
       "title": "2026年度夏季の電力需給の見通し（8月14日公表）",
       "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/260814_jyukyu.pdf",
       "date": "2026-08-14"
-    },
-    {
-      "title": "2026年度夏季の電力需給の見通し（8月7日公表）",
-      "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/260807_jyukyu.pdf",
-      "date": "2026-08-10"
     }
   ]
 }

@@ -1,7 +1,67 @@
 {
-  "fetched_at": "2026-12-18T10:19:18.162159+09:00",
+  "fetched_at": "2026-12-19T10:07:45.364394+09:00",
   "source_url": "https://feeds.feedburner.com/TheHackersNews",
   "entries": [
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -191,66 +251,6 @@
       "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
       "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
       "date": "2026-12-14"
-    },
-    {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "date": "2026-12-12"
     }
   ]
 }

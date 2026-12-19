@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-18T10:18:42.994948+09:00",
+  "fetched_at": "2026-12-19T10:07:10.081906+09:00",
   "source_url": "https://www.npa.go.jp/newlyarrived/index.html",
   "entries": [
+    {
+      "title": "「チャイルドシートの使用義務に関する有識者検討会」について",
+      "url": "https://www.npa.go.jp/bureau/traffic/council/index.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "令和８年中の月別自殺者数について（11月末の暫定値）",
       "url": "https://www.npa.go.jp/news/release/2026/20261211002.html",
@@ -66,11 +71,6 @@
       "title": "アクセス制御機能に関する技術の研究開発情報の募集について",
       "url": "https://www.npa.go.jp/news/release/2026/20261201318.html",
       "date": "2026-12-01"
-    },
-    {
-      "title": "山口県宇部市の旧長生炭鉱で亡くなった方々の遺族を探しています。",
-      "url": "https://www.npa.go.jp/news/other/index.html",
-      "date": "2026-11-18"
     }
   ]
 }

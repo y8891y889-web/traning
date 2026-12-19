@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-18T10:18:39.419312+09:00",
+  "fetched_at": "2026-12-19T10:07:06.948893+09:00",
   "source_url": "https://www.soumu.go.jp/toukei/snews_back.html",
   "entries": [
+    {
+      "title": "令和7年国勢調査　移動人口の男女・年齢等集計",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000143.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "2025年基準 消費者物価指数 全国 2026年(令和8年)11月分",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html",
@@ -495,11 +500,6 @@
     {
       "title": "令和6年全国家計構造調査　家計収支に関する結果の公表",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000279.html",
-      "date": "2025-12-19"
-    },
-    {
-      "title": "2020年基準 消費者物価指数 全国 2025年(令和7年)11月分",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000333.html",
       "date": "2025-12-19"
     }
   ]

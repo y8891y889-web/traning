@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-18T10:18:51.765354+09:00",
+  "fetched_at": "2026-12-19T10:07:19.101599+09:00",
   "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
   "entries": [
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18"
+    },
     {
       "title": "Inductive Automation Ignition",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -53,29 +58,19 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Oxford Instruments Imaris Viewer",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
       "date": "2026-12-17"
     },
     {
-      "title": "LPD-MAX LPD-503",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "date": "2026-12-17"
     },
     {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-16"
-    },
-    {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Mitsubishi Electric GX Works3",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "date": "2026-12-15"
     },
     {
       "title": "Siemens Polarion",
@@ -88,13 +83,13 @@
       "date": "2026-12-15"
     },
     {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "title": "Siemens SIMATIC S7-1500",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
       "date": "2026-12-15"
     },
     {
-      "title": "Siemens SIMATIC S7-1500",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-15"
     },
     {
@@ -108,23 +103,18 @@
       "date": "2026-12-15"
     },
     {
-      "title": "Siemens debsbom",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "title": "Advance Care IP Nurse Call System",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
       "date": "2026-12-15"
     },
     {
       "title": "Schneider Electric PowerLogic Engineering Suite",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Advance Care IP Nurse Call System",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
       "date": "2026-12-15"
     },
     {
@@ -150,6 +140,16 @@
     {
       "title": "Siemens SCALANCE LPE9403 and LPE9423",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Siemens debsbom",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
       "date": "2026-12-15"
     }
   ]

@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2026-12-18T10:18:40.024827+09:00",
+  "fetched_at": "2026-12-19T10:07:07.214628+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261221.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "「諸外国のプライベートデットの実態に関する調査」報告書について公表しました。",
+      "url": "https://www.fsa.go.jp/common/about/research/20261218-2/20261218.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第４回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261218.html",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "「ウェルスマネジメントサービスの提供に向けた環境整備に関する調査」報告書について公表しました。",
+      "url": "https://www.fsa.go.jp/common/about/research/20261218/20261218.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "「AI等の健全な利活用の推進に関する研究会」（第２回）議事次第について公表しました。",
       "url": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html",
@@ -981,26 +1001,6 @@
       "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年９月25日）について掲載しました。",
       "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20260925-1.html",
       "date": "2026-10-07"
-    },
-    {
-      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第１回）議事録について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijiroku/20260916.html",
-      "date": "2026-10-07"
-    },
-    {
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年９月29日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20260929-1.html",
-      "date": "2026-10-07"
-    },
-    {
-      "title": "バーゼル銀行監督委員会による議事要旨について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261006/20261006.html",
-      "date": "2026-10-06"
-    },
-    {
-      "title": "令和８年熊本地震関連情報に関する特設ページを更新しました。",
-      "url": "https://www.fsa.go.jp/ordinary/earthquake202607/press.html",
-      "date": "2026-10-05"
     }
   ]
 }
