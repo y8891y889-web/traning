@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-20T09:37:52.909848+09:00",
+  "fetched_at": "2026-12-21T10:01:55.335459+09:00",
   "source_url": "https://www.soumu.go.jp/toukei/snews_back.html",
   "entries": [
+    {
+      "title": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html",
+      "date": "2026-12-21"
+    },
     {
       "title": "令和7年国勢調査　移動人口の男女・年齢等集計",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000143.html",
@@ -496,11 +501,6 @@
       "title": "「サービス産業動態統計調査」2025年（令和7年）10月分（速報）",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000327.html",
       "date": "2025-12-22"
-    },
-    {
-      "title": "令和6年全国家計構造調査　家計収支に関する結果の公表",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000279.html",
-      "date": "2025-12-19"
     }
   ]
 }

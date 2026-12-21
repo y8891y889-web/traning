@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-20T09:37:49.356577+09:00",
+  "fetched_at": "2026-12-21T10:01:52.511309+09:00",
   "source_url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
   "entries": [
+    {
+      "title": "国債国債金利情報(令和8年12月18日)(CSV:2KB)",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "date": "2026-12-18"
+    },
     {
       "title": "会見等片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
       "url": "https://www.mof.go.jp/public_relations/conference/my20261217.html",
@@ -30,11 +35,6 @@
     {
       "title": "関税制度関税・外国為替等審議会　関税分科会（令和8年12月17日開催）配付資料",
       "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/material/kana20261217.html",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "国債国債金利情報(令和8年12月17日)(CSV:2KB)",
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
       "date": "2026-12-17"
     },
     {
