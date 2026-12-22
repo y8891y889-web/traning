@@ -1,7 +1,22 @@
 {
-  "fetched_at": "2026-12-21T10:02:33.212861+09:00",
+  "fetched_at": "2026-12-22T12:11:35.617409+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33644",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33642",
+      "date": "2026-12-21"
+    },
     {
       "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
       "url": "https://isc.sans.edu/diary/rss/33640",
@@ -36,21 +51,6 @@
       "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
       "url": "https://isc.sans.edu/diary/rss/33628",
       "date": "2026-12-16"
-    },
-    {
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
-      "url": "https://isc.sans.edu/diary/rss/33622",
-      "date": "2026-12-14"
     }
   ]
 }

@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-21T10:02:32.794564+09:00",
+  "fetched_at": "2026-12-22T12:11:35.100255+09:00",
   "source_url": "https://www.cyber.gc.ca/en/",
   "entries": [
     {
-      "title": "Mitel security advisory (AV26-1227) – Update 2",
-      "url": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-      "date": "2026-12-18"
+      "title": "ConnectWise security advisory (AV26-1292)",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
+      "date": "2026-12-21"
     },
     {
-      "title": "Acronis security advisory (AV26-1281) - Update 1",
-      "url": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
-      "date": "2026-12-18"
+      "title": "Red Hat security advisory (AV26-1291)",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
+      "date": "2026-12-21"
     },
     {
-      "title": "SonicWall security advisory (AV26-1289)",
-      "url": "https://www.cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
-      "date": "2026-12-18"
+      "title": "IBM security advisory (AV26-1290)",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
+      "date": "2026-12-21"
     }
   ]
 }

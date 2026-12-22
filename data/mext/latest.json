@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-21T10:02:00.374478+09:00",
+  "fetched_at": "2026-12-22T12:10:59.551007+09:00",
   "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
   "entries": [
+    {
+      "title": "2026年12月18日北海道東方沖の地震の評価を公表しました（地震調査研究推進本部地震調査委員会）",
+      "url": "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00316.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "関芳弘文部科学大臣記者会見録（令和8年12月18日）",
       "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00761.html",
@@ -76,11 +81,6 @@
       "title": "関芳弘文部科学大臣記者会見録（令和8年11月24日）",
       "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00754.html",
       "date": "2026-11-24"
-    },
-    {
-      "title": "関芳弘文部科学大臣記者会見録（令和8年11月20日）",
-      "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00753.html",
-      "date": "2026-11-20"
     }
   ]
 }
