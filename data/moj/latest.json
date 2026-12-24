@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-23T11:02:50.935615+09:00",
+  "fetched_at": "2026-12-24T11:20:09.878576+09:00",
   "source_url": "https://www.moj.go.jp/list_info.html",
   "entries": [
+    {
+      "title": "法務大臣閣議後記者会見の概要－令和８年１２月１８日（金）",
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01202.html",
+      "date": "2026-12-18"
+    },
     {
       "title": "令和９年司法試験の実施について（令和８年１２月１８日更新）",
       "url": "https://www.moj.go.jp/jinji/shihoushiken/jinji08_00297.html",
@@ -996,11 +1001,6 @@
       "title": "法務大臣閣議後記者会見の概要－令和７年１月１０日（金）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00577.html",
       "date": "2025-01-10"
-    },
-    {
-      "title": "鈴木法務大臣年頭所感－令和７年１月８日（水）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00576.html",
-      "date": "2025-01-08"
     }
   ]
 }

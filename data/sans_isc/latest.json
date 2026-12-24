@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-23T11:03:33.053588+09:00",
+  "fetched_at": "2026-12-24T11:20:55.010384+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "date": "2026-12-23"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "url": "https://isc.sans.edu/diary/rss/33652",
@@ -46,11 +51,6 @@
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
       "url": "https://isc.sans.edu/diary/rss/33634",
       "date": "2026-12-17"
-    },
-    {
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "date": "2026-12-16"
     }
   ]
 }

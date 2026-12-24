@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2026-12-23T11:02:54.112407+09:00",
+  "fetched_at": "2026-12-24T11:20:12.310936+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "「監査基準の改訂に関する意見書」について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "「サステナビリティ情報の保証業務に関する基準、品質管理に関する基準及び倫理・独立性に関する基準の設定に係る意見書」について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-4/20261223-4.html",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。",
+      "url": "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html",
+      "date": "2026-12-23"
+    },
     {
       "title": "警察庁と金融庁による局長級会合（第3回）の開催について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261222-2/20261222-2.html",
@@ -981,26 +1001,6 @@
       "title": "プルデンシャル生命保険株式会社、ジブラルタ生命保険株式会社及びプルデンシャル・ホールディング・オブ・ジャパン株式会社に対する行政処分について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/hoken/20261009/20261009.html",
       "date": "2026-10-09"
-    },
-    {
-      "title": "現下の情勢を踏まえたサイバーセキュリティ対策の強化と各種取引申込等における対応について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261009/20261009.html",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "令和６年能登半島地震関連情報に関する特設ページを更新しました。（令和８年10月９日 10時00分時点）",
-      "url": "https://www.fsa.go.jp/ordinary/earthquake202401/press.html",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "「熊本産業復興相談センター」の開設及び「令和８年熊本地震復興支援ファンド」の設立について（令和８年熊本地震による被災事業者の多重債務問題対応）公表しました。",
-      "url": "https://www.fsa.go.jp/ordinary/earthquake202607/fund.html",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第２回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261009.html",
-      "date": "2026-10-08"
     }
   ]
 }

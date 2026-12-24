@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-23T11:02:47.824371+09:00",
+  "fetched_at": "2026-12-24T11:20:07.149842+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "IP360補助金第2回・第3回採択結果を公表しました",
+      "url": "https://www.meti.go.jp/policy/mono_info_service/contents/2026/saitaku/list.html",
+      "date": "2026-12-23"
+    },
     {
       "title": "日本産業規格（JIS）を制定・改正しました（2026年12月分）",
       "url": "https://www.meti.go.jp/policy/economy/hyojun-kijun/jiskouji/20261221001.html",
@@ -280,11 +285,6 @@
     {
       "title": "日本産業規格（JIS）を制定・改正しました（2026年8月分）",
       "url": "https://www.meti.go.jp/policy/economy/hyojun-kijun/jiskouji/20260820001.html",
-      "date": "2026-08-20"
-    },
-    {
-      "title": "認定エッセンシャルサービス制度活用セミナーを開催します",
-      "url": "https://es-seminar.go.jp/",
       "date": "2026-08-20"
     }
   ]

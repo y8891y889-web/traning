@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-23T11:02:56.860902+09:00",
+  "fetched_at": "2026-12-24T11:20:14.700892+09:00",
   "source_url": "https://www.boj.or.jp/statistics/outline/notice_2026/index.htm",
   "entries": [
+    {
+      "title": "時系列統計データ検索サイトにおける統計の掲載時刻変更について",
+      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261223a.htm",
+      "date": "2026-12-23"
+    },
     {
       "title": "「BIS国際資金取引統計および国際与信統計の日本分集計結果」の訂正について",
       "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261223b.htm",

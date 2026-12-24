@@ -196,3 +196,6 @@
 {"title": "Webmin security advisory (AV26-1296)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296", "date": "2026-12-22", "found_at": "2026-12-23T11:03:32.560305+09:00"}
 {"title": "ServiceNow security advisory (AV26-1285) – Update 1", "url": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285", "date": "2026-12-22", "found_at": "2026-12-23T11:03:32.560305+09:00"}
 {"title": "Apple security advisory (AV26-1294) - Update 1", "url": "https://www.cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294", "date": "2026-12-22", "found_at": "2026-12-23T11:03:32.560305+09:00"}
+{"title": "MongoDB security advisory (AV26-1301)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301", "date": "2026-12-23", "found_at": "2026-12-24T11:20:54.532498+09:00"}
+{"title": "Adobe security advisory (AV26-1300)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300", "date": "2026-12-23", "found_at": "2026-12-24T11:20:54.532498+09:00"}
+{"title": "PHP Group security advisory (AV26-1299)", "url": "https://www.cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299", "date": "2026-12-23", "found_at": "2026-12-24T11:20:54.532498+09:00"}
