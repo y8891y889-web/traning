@@ -1,7 +1,32 @@
 {
-  "fetched_at": "2026-12-24T11:20:12.310936+09:00",
+  "fetched_at": "2026-12-25T11:17:57.519566+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "「モニタリング実務上の考え方と視点」について公表しました。",
+      "url": "https://www.fsa.go.jp/common/about/kaikaku/monitoring/index.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "「保険会社向けの総合的な監督指針」の一部改正（案）に対するパブリックコメントの結果等について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/hoken/20261224/20261224.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/ios/20261224/20261224.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "無登録で金融商品取引業を行う者の名称等について更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "令和６年能登半島地震関連情報に関する特設ページを更新しました。（令和８年12月24日 10時00分時点）",
+      "url": "https://www.fsa.go.jp/ordinary/earthquake202401/press.html",
+      "date": "2026-12-24"
+    },
     {
       "title": "「監査基準の改訂に関する意見書」について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
@@ -445,11 +470,6 @@
     {
       "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」を公表しました。",
       "url": "https://www.fsa.go.jp/inter/fsf/20261126/20261126.html",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "無登録で金融商品取引業を行う者の名称等について更新しました。",
-      "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
       "date": "2026-11-26"
     },
     {
@@ -980,26 +1000,6 @@
     {
       "title": "第25回「金融庁・日本銀行連絡会」の開催について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/sonota/20261009nichiginrenrakukai.html",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "（株）出前館との契約締結交渉者の従業員から伝達を受けた海外居住者による内部者取引に対する違反事実がないと認める旨の決定について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261009/20261009.html",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "「トランジション・ファイナンス環境整備検討会」（第14回）議事要旨について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/transition_finance/gijiyousi/20260821.html",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "「トランジション・ファイナンス環境整備検討会」（第14回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/transition_finance/siryou/20260821.html",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "プルデンシャル生命保険株式会社、ジブラルタ生命保険株式会社及びプルデンシャル・ホールディング・オブ・ジャパン株式会社に対する行政処分について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/hoken/20261009/20261009.html",
       "date": "2026-10-09"
     }
   ]

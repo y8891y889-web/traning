@@ -1,16 +1,46 @@
 {
-  "fetched_at": "2026-12-24T11:20:09.167538+09:00",
+  "fetched_at": "2026-12-25T11:17:52.922937+09:00",
   "source_url": "https://www.mof.go.jp/public_relations/whats_new/202612.html",
   "entries": [
+    {
+      "title": "財政投融資財政投融資分科会（令和8年12月24日開催）資料一覧",
+      "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261224.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "財政投融資財政融資資金預託金利（令和9年1月1日以降適用）",
+      "url": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/yotaku20261225.html",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "財政投融資財政融資資金貸付金利（令和9年1月1日以降適用）",
+      "url": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/kashi20261225.html",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "国債国債金利情報(令和8年12月24日)(CSV:2KB)",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "国債2年利付国債（第492回）の第II非価格競争入札結果（令和8年12月24日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224a.htm",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "会見等片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))",
+      "url": "https://www.mof.go.jp/public_relations/conference/my20261222.html",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "国債2年利付国債（第492回）の入札結果（令和8年12月24日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224.htm",
+      "date": "2026-12-24"
+    },
     {
       "title": "国債2年利付国債（第492回）の入札発行（令和8年12月24日入札）",
       "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm",
       "date": "2026-12-24"
-    },
-    {
-      "title": "国債国債金利情報(令和8年12月23日)(CSV:2KB)",
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "date": "2026-12-23"
     },
     {
       "title": "関税制度関税・外国為替等審議会　関税分科会（令和8年11月20日開催）議事録",
