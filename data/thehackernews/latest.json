@@ -1,7 +1,52 @@
 {
-  "fetched_at": "2026-12-25T11:18:40.262039+09:00",
+  "fetched_at": "2026-12-26T11:08:52.605622+09:00",
   "source_url": "https://feeds.feedburner.com/TheHackersNews",
   "entries": [
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "date": "2026-12-25"
+    },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -206,51 +251,6 @@
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "date": "2026-12-19"
-    },
-    {
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "date": "2026-12-18"
     }
   ]
 }

@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-25T11:17:53.860442+09:00",
+  "fetched_at": "2026-12-26T11:08:08.921294+09:00",
   "source_url": "https://www.moj.go.jp/list_info.html",
   "entries": [
+    {
+      "title": "法務大臣臨時記者会見の概要－令和８年１２月２２日（火）",
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01204.html",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "法務大臣閣議後記者会見の概要－令和８年１２月２２日（火）",
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01203.html",
+      "date": "2026-12-22"
+    },
     {
       "title": "法務大臣閣議後記者会見の概要－令和８年１２月１８日（金）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01202.html",
@@ -991,16 +1001,6 @@
       "title": "法務大臣閣議後記者会見の概要－令和７年１月２１日（火）",
       "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00579.html",
       "date": "2025-01-21"
-    },
-    {
-      "title": "法務大臣閣議後記者会見の概要－令和７年１月１７日（金）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00578.html",
-      "date": "2025-01-17"
-    },
-    {
-      "title": "法務大臣閣議後記者会見の概要－令和７年１月１０日（金）",
-      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00577.html",
-      "date": "2025-01-10"
     }
   ]
 }

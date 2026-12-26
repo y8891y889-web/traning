@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-25T11:17:50.289891+09:00",
+  "fetched_at": "2026-12-26T11:08:05.868757+09:00",
   "source_url": "https://www.meti.go.jp/oshirase/index.html",
   "entries": [
+    {
+      "title": "2026年度冬季の電力需給の見通し（12月25日公表）",
+      "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/electricity_measures/pdf/261225_jyukyu.pdf",
+      "date": "2026-12-25"
+    },
     {
       "title": "IP360補助金第2回・第3回採択結果を公表しました",
       "url": "https://www.meti.go.jp/policy/mono_info_service/contents/2026/saitaku/list.html",
@@ -280,11 +285,6 @@
     {
       "title": "「第6回SaMD産学官連携フォーラム」開催のお知らせ",
       "url": "https://k3rws.stage.ac/samd-forum2026/",
-      "date": "2026-08-20"
-    },
-    {
-      "title": "日本産業規格（JIS）を制定・改正しました（2026年8月分）",
-      "url": "https://www.meti.go.jp/policy/economy/hyojun-kijun/jiskouji/20260820001.html",
       "date": "2026-08-20"
     }
   ]
