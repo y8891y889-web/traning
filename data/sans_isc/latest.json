@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-27T10:19:03.171072+09:00",
+  "fetched_at": "2026-12-28T10:59:54.977935+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "date": "2026-12-27"
+    },
     {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "url": "https://isc.sans.edu/diary/rss/33654",
@@ -46,11 +51,6 @@
       "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
       "url": "https://isc.sans.edu/diary/rss/33636",
       "date": "2026-12-18"
-    },
-    {
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "date": "2026-12-17"
     }
   ]
 }

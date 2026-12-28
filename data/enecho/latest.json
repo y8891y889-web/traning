@@ -1,36 +1,31 @@
 {
-  "fetched_at": "2026-12-27T10:18:25.355307+09:00",
+  "fetched_at": "2026-12-28T10:59:14.544491+09:00",
   "source_url": "https://www.enecho.meti.go.jp/notice/whatsnew/2026/",
   "entries": [
     {
+      "title": "ガス事業生産動態統計調査を更新しました",
+      "url": "https://www.enecho.meti.go.jp/statistics/gas/ga001/",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "ガス事業生産動態統計調査（ガス小売事業（特定ガス発生設備においてガスを発生させ、導管によりこれを供給するものに限る））を更新しました",
+      "url": "https://www.enecho.meti.go.jp/statistics/gas/ga002/",
+      "date": "2026-12-21"
+    },
+    {
       "title": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）",
       "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/energyhakusho2026.html",
-      "date": "2026-12-21"
+      "date": "2026-12-04"
     },
     {
       "title": "GXをパワーアップ！ エネルギー危機に強い日本をつくる「パワーGX」とは？",
       "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/powerr_gx_2026.html",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "燃料油の支援は段階的な見直しへ。今冬の電気・ガス料金支援や地域の灯油支援もチェック！",
-      "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/electricity_gas_shien_2026.html",
       "date": "2026-12-03"
     },
     {
       "title": "公募結果を更新しました",
       "url": "https://www.enecho.meti.go.jp/appli/public_offer_result/",
       "date": "2026-11-30"
-    },
-    {
-      "title": "ガス事業生産動態統計調査を更新しました",
-      "url": "https://www.enecho.meti.go.jp/statistics/gas/ga001/",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "ガス事業生産動態統計調査（ガス小売事業（特定ガス発生設備においてガスを発生させ、導管によりこれを供給するものに限る））を更新しました",
-      "url": "https://www.enecho.meti.go.jp/statistics/gas/ga002/",
-      "date": "2026-11-25"
     },
     {
       "title": "「ICEF 2026」開催！GXから宇宙データセンターまで、最新テーマを世界の有識者が議論",
