@@ -1,7 +1,32 @@
 {
-  "fetched_at": "2026-12-28T10:59:13.683455+09:00",
+  "fetched_at": "2026-12-29T13:10:00.651012+09:00",
   "source_url": "https://www.fsa.go.jp/recent/recent2026.html",
   "entries": [
+    {
+      "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "経営強化計画等の変更承認について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "共同化措置実施計画の認定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "外国監査法人等の廃業等の届出について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
+      "date": "2026-12-28"
+    },
     {
       "title": "金融機関における貸付条件の変更等の状況についてを更新しました。",
       "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
@@ -976,31 +1001,6 @@
       "title": "金融審議会「ディスクロージャーワーキング・グループ」（第６回）議事録について公表しました。",
       "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20260904.html",
       "date": "2026-10-23"
-    },
-    {
-      "title": "企業会計審議会第３回サステナビリティ情報保証部会の開催について掲載しました。",
-      "url": "https://www.fsa.go.jp/news/r8/singi/20261029.html",
-      "date": "2026-10-22"
-    },
-    {
-      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第１回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261020.html",
-      "date": "2026-10-20"
-    },
-    {
-      "title": "「秋季金融庁-米国SEC金融規制対話」の開催について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/etc/20261020.html",
-      "date": "2026-10-20"
-    },
-    {
-      "title": "バーゼル銀行監督委員会による「整合性評価プログラム（RCAP）におけるレバレッジ比率規制の評価」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261020/20261020.html",
-      "date": "2026-10-20"
-    },
-    {
-      "title": "「AI時代を見据えたオンチェーン金融フォーラム」（第１回）議事録について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/ai_onchain/gijiroku/20260930.html",
-      "date": "2026-10-19"
     }
   ]
 }
