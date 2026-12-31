@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-30T11:33:31.069519+09:00",
+  "fetched_at": "2026-12-31T11:22:06.458776+09:00",
   "source_url": "https://www.cyber.gc.ca/en/",
   "entries": [
     {
-      "title": "[Control systems] Hitachi security advisory (AV26-1307)",
-      "url": "https://www.cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
-      "date": "2026-12-29"
+      "title": "VMware security advisory (AV26-1279) – Update 1",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+      "date": "2026-12-30"
     },
     {
-      "title": "Dell security advisory (AV26-1306)",
-      "url": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
-      "date": "2026-12-29"
+      "title": "Trellix security advisory (AV26-1293) - Update 1",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+      "date": "2026-12-30"
     },
     {
-      "title": "PaperCut security advisory (AV26-1305)",
+      "title": "PaperCut security advisory (AV26-1305) - Update 1",
       "url": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     }
   ]
 }
