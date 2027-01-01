@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-31T11:22:06.458776+09:00",
+  "fetched_at": "2027-01-01T11:34:13.674277+09:00",
   "source_url": "https://www.cyber.gc.ca/en/",
   "entries": [
+    {
+      "title": "Halo security advisory (AV26-1308) - Update 1",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+      "date": "2026-12-31"
+    },
     {
       "title": "VMware security advisory (AV26-1279) – Update 1",
       "url": "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
@@ -10,11 +15,6 @@
     {
       "title": "Trellix security advisory (AV26-1293) - Update 1",
       "url": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "PaperCut security advisory (AV26-1305) - Update 1",
-      "url": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
       "date": "2026-12-30"
     }
   ]
