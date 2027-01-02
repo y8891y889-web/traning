@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2027-01-01T11:34:14.157538+09:00",
+  "fetched_at": "2027-01-02T11:32:19.116430+09:00",
   "source_url": "https://isc.sans.edu/rssfeed.xml",
   "entries": [
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "date": "2027-01-01"
+    },
     {
       "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
       "url": "https://isc.sans.edu/diary/rss/33664",
@@ -45,11 +50,6 @@
     {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
       "url": "https://isc.sans.edu/diary/rss/33648",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33646",
       "date": "2026-12-22"
     }
   ]
